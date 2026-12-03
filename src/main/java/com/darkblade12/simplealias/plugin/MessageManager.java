@@ -1,6 +1,6 @@
 package com.darkblade12.simplealias.plugin;
 
-import org.apache.commons.lang.StringEscapeUtils;
+import org.apache.commons.lang3.StringEscapeUtils;
 import org.bukkit.ChatColor;
 
 import java.text.MessageFormat;

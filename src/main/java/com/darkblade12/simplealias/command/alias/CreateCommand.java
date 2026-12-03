@@ -7,7 +7,7 @@ import com.darkblade12.simplealias.alias.AliasException;
 import com.darkblade12.simplealias.alias.AliasManager;
 import com.darkblade12.simplealias.plugin.command.CommandBase;
 import com.darkblade12.simplealias.plugin.settings.InvalidValueException;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.bukkit.command.CommandSender;
 
 public final class CreateCommand extends CommandBase<SimpleAlias> {

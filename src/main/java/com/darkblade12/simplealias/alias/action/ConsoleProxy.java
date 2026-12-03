@@ -39,6 +39,20 @@ final class ConsoleProxy implements ConsoleCommandSender {
     }
 
     @Override
+    public void sendMessage(java.util.UUID sender, String message) {
+        if (!silent) {
+            source.sendMessage(sender, message);
+        }
+    }
+
+    @Override
+    public void sendMessage(java.util.UUID sender, String... messages) {
+        if (!silent) {
+            source.sendMessage(sender, messages);
+        }
+    }
+
+    @Override
     public Server getServer() {
         return source.getServer();
     }
@@ -46,6 +60,11 @@ final class ConsoleProxy implements ConsoleCommandSender {
     @Override
     public String getName() {
         return source.getName();
+    }
+
+    @Override
+    public net.kyori.adventure.text.Component name() {
+        return net.kyori.adventure.text.Component.text(source.getName());
     }
 
     @Override
@@ -153,6 +172,13 @@ final class ConsoleProxy implements ConsoleCommandSender {
     public void sendRawMessage(String message) {
         if (!silent && source instanceof Conversable) {
             ((Conversable) source).sendRawMessage(message);
+        }
+    }
+
+    @Override
+    public void sendRawMessage(java.util.UUID sender, String message) {
+        if (!silent && source instanceof Conversable) {
+            ((Conversable) source).sendRawMessage(sender, message);
         }
     }
 }

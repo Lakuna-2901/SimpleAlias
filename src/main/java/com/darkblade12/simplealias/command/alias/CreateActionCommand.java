@@ -9,7 +9,7 @@ import com.darkblade12.simplealias.alias.action.CommandAction;
 import com.darkblade12.simplealias.alias.action.MessageAction;
 import com.darkblade12.simplealias.plugin.command.CommandBase;
 import com.darkblade12.simplealias.util.MessageUtils;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.bukkit.command.CommandSender;
 
 import java.util.Arrays;

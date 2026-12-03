@@ -2,7 +2,7 @@ package com.darkblade12.simplealias.alias.action;
 
 import com.darkblade12.simplealias.SimpleAlias;
 import com.darkblade12.simplealias.alias.AliasCommand;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.bukkit.Bukkit;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.ConsoleCommandSender;

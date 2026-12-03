@@ -19,7 +19,7 @@ import com.darkblade12.simplealias.plugin.settings.SettingInfo;
 import com.darkblade12.simplealias.replacer.Replacer;
 import com.darkblade12.simplealias.util.ConvertUtils;
 import com.darkblade12.simplealias.util.MessageUtils;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.World;
